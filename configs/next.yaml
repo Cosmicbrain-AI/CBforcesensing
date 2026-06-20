@@ -1,0 +1,23 @@
+# NEXT free-space inverse-dynamics model (paper Table 3).
+n_joints: 6
+features:
+  history: 50                 # H, look-back window (Appendix A.2 best)
+  use_velocity: true          # input includes qdot
+  use_tracking_error: true    # input includes dq_d = q_cmd - q
+model:
+  lstm_hidden: 128            # Table 3
+  lstm_layers: 2              # Table 3
+  head_hidden: 256            # Table 3
+  dropout: 0.1                # Table 3
+train:
+  lr: 1.0e-3                  # Table 3
+  weight_decay: 1.0e-6        # Table 3
+  grad_clip: 1.0              # Table 3
+  batch_size: 256
+  val_fraction: 0.1
+  patience: 20                # early stopping (Table 3)
+  warmup_epochs: 10           # early stopping warmup (Table 3)
+  min_delta: 1.0e-5           # early stopping min delta (Table 3)
+deploy:
+  data_hz: 100                # paper deploys NEXT at 100 Hz
+  # torque_constant K is per-joint (Nm/A); from datasheet or current-torque curve

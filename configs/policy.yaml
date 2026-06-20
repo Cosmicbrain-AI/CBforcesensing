@@ -1,0 +1,21 @@
+# Behavior-cloning policy (paper Table 6).
+policy:
+  action_dim: 7               # joints + gripper
+  action_chunk: 30            # Table 6
+  hidden: 768                 # Table 6
+  n_layers: 6                 # Table 6 decoder layers
+  n_heads: 8                  # Table 6
+  dropout: 0.1
+  eval_steps: 10              # Euler ODE steps at inference (Table 6)
+  time_sampling_beta: [1.0, 1.5]  # tau ~ Beta(1.0, 1.5) (Table 6)
+encoders:
+  image_backbone: dinov3_vitb16   # DINOv3-Base (Appendix B)
+  token_dim: 64
+train:
+  lr: 3.0e-4                  # Table 6
+  weight_decay: 0.05          # Table 6
+  betas: [0.9, 0.95]          # Table 6
+  batch_size: 128             # Table 6
+  epochs: 20                  # Table 6 (15-20)
+  warmup_steps: 500           # Table 6
+  lr_schedule: cosine

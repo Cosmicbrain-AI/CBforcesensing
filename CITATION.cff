@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "Independent reimplementation. Please cite the original paper below."
+title: "FACTR 2 (reimplementation: NEXT + FIRST)"
+authors:
+  - name: CosmicBrain AI
+type: software
+license: MIT
+repository-code: "https://github.com/OWNER/factr2"
+references:
+  - type: article
+    title: "FACTR 2: Learning External Force Sensing for Commodity Robot Arms Improves Policy Learning"
+    authors:
+      - family-names: Oh
+        given-names: Steven
+      - family-names: Liu
+        given-names: "Jason Jingzhou"
+      - family-names: Tao
+        given-names: Tony
+      - family-names: Han
+        given-names: Philip
+      - family-names: Shaw
+        given-names: Kenneth
+      - family-names: Funabashi
+        given-names: Satoshi
+      - family-names: Salakhutdinov
+        given-names: Ruslan
+      - family-names: Pathak
+        given-names: Deepak
+    year: 2026
+    notes: "arXiv:2606.12406"
+    url: "https://arxiv.org/abs/2606.12406"

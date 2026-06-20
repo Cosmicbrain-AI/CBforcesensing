@@ -1,0 +1,13 @@
+# Core: NEXT + FIRST run with just these (NEXT training/inference needs torch).
+numpy>=1.24
+torch>=2.1            # NEXT model + flow-matching policy
+pyyaml>=6.0
+pytest>=7.0
+
+# --------------------------------------------------------------------------
+# Optional, install only what you need; each is isolated behind an adapter.
+# --------------------------------------------------------------------------
+# pin                 # Pinocchio dynamics for the FILIC / observer baselines
+# mujoco              # alternative dynamics backend (paper's FILIC uses MuJoCo)
+# dinov3              # image encoder for the BC policy (facebookresearch/dinov3)
+#                     # see github.com/facebookresearch/dinov3 for install + weights
