@@ -1,4 +1,4 @@
-# FACTR 2 (reimplementation)
+# CB - Force Sensing
 
 [![ci](https://github.com/OWNER/factr2/actions/workflows/ci.yml/badge.svg)](https://github.com/OWNER/factr2/actions/workflows/ci.yml)
 
